@@ -1,0 +1,33 @@
+html {
+  margin: 0;
+}
+
+span {
+  display: block;
+}
+body {
+  margin: 0;
+  height: 100vh;
+}
+
+
+.button {
+  width: 100px;
+  height: 100px;
+  border: solid black 2px;
+  display: inline-block;
+}
+
+#grey {
+  background: grey;
+}
+
+#pink {
+  background: pink;
+}
+#turquoise{
+  background: turquoise;
+}
+#yellow {
+  background: yellow;
+}
